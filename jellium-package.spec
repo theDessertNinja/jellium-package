@@ -48,5 +48,12 @@ patchelf --set-rpath '$ORIGIN:/usr/lib64/cef' build/jellium-desktop
 %install
 install -Dm755 build/jellium-desktop "%{buildroot}%{_bindir}/jellium-desktop"
 
+install -Dm644 resources/linux/net.nullsum.JelliumDesktop.svg "%{buildroot}%{_datadir}/icons/hicolor/scalable/apps/net.nullsum.JelliumDesktop.svg"
+
+install -Dm644 resources/linux/net.nullsum.JelliumDesktop.desktop "%{buildroot}%{_datadir}/applications/net.nullsum.JelliumDesktop.desktop"
+
 %files
+%license
 %{_bindir}/jellium-desktop
+%{_datadir}/icons/hicolor/scalable/apps/net.nullsum.JelliumDesktop.svg
+%{_datadir}/applications/net.nullsum.JelliumDesktop.desktop
